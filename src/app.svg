@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512">
+<title>Coral Chat Cat</title>
+<defs><linearGradient id="coral" x1="0" y1="0" x2="0.4" y2="1"><stop stop-color="#ff893d"/><stop offset="1" stop-color="#ea304f"/></linearGradient></defs>
+<circle cx="64" cy="64" r="63" fill="url(#coral)"/>
+<path fill="#ffffff" d="M22 67 Q22 57 28 48 L29 30 Q29 24 35 27 L52 37 Q64 34 76 37 L93 27 Q99 24 99 30 L100 48 Q106 57 106 67 C106 87 88 97 65 97 Q62 97 59 97 L39 107 Q35 109 36 104 L39 92 Q22 84 22 67Z"/>
+<path fill="#42203e" d="M40 62 C40 51 52 51 52 62 L52 66 C52 77 40 77 40 66Z"/>
+<path fill="#42203e" d="M75 62 L87 56 C92 53 96 60 90 63 L83 66 L90 68 C95 70 93 77 87 75 L75 70 Q69 66 75 62Z"/>
+<path fill="#ee4050" d="M59 74 Q56 70 61 70 L67 70 Q72 70 69 74 L66 77 Q64 79 62 77Z"/>
+</svg>

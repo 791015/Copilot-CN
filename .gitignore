@@ -1,0 +1,10 @@
+*.lnk
+*.lnk.*
+*.bak
+*.exe
+*.pdb
+GitHubconfig.txt*
+*.tmp
+bin/
+obj/
+dist/
